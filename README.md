@@ -1,2 +1,1 @@
-# s-cs107e
-Stanford cs107e winter 2025
+# CS107e Winter 2025 
